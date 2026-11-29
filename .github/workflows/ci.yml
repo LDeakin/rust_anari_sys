@@ -99,6 +99,8 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Install build tools
         run: sudo apt-get update && sudo apt-get install -y ninja-build
+      - name: Install Embree and TBB
+        uses: ./ANARI-SDK/.github/actions/install_embree
       - name: Build the ANARI helide device library
         run: |
           cmake -S ANARI-SDK -B sdk-build -GNinja \
