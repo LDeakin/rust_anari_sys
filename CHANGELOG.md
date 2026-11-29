@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/LDeakin/rust_anari_sys/compare/0.3.0+anari.0.16.0...HEAD)
 
+### Changed
+- Bump `ANARI-SDK` to 0.17.0
+
 ## [0.3.0+anari.0.16.0](https://github.com/LDeakin/rust_anari_sys/releases/tag/v0.3.0+anari.0.16.0) - 2026-07-20
 
 ### Changed
